@@ -1,10 +1,10 @@
 {
- "version": "2.1-rc.2",
- "file": "crew-2.1-rc.2.crewpkg",
- "url": "https://github.com/bishoikhella/crew-updates/releases/download/test-2.1-rc.2/crew-2.1-rc.2.crewpkg",
- "sha256": "de3a793984d35aba4c7501342b7c98c164f3bdf4f1caee516202eb0e9db92ea0",
- "size": 16675372,
- "published": "2026-12-26",
+ "version": "2.1-rc.3",
+ "file": "crew-2.1-rc.3.crewpkg",
+ "url": "https://github.com/bishoikhella/crew-updates/releases/download/test-2.1-rc.3/crew-2.1-rc.3.crewpkg",
+ "sha256": "e69418b6b1e3047a352bbbb6cbacc6b24d41b989578ee8c66737d52efac5e6de",
+ "size": 16933600,
+ "published": "2026-12-27",
  "min_version": "1.0.0",
  "file_lists": "https://github.com/bishoikhella/crew-updates/releases/download/test-{version}/crew-{version}.files",
  "channel": "test",
@@ -16,7 +16,7 @@
   },
   {
    "kind": "file",
-   "url": "https://github.com/bishoikhella/crew-updates/releases/download/test-2.1-rc.2/crew-2.1-rc.2.crewpkg"
+   "url": "https://github.com/bishoikhella/crew-updates/releases/download/test-2.1-rc.3/crew-2.1-rc.3.crewpkg"
   }
  ]
 }
